@@ -6,7 +6,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-green)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Eng-RICE--POT-purple)
 
-A chapter-by-chapter learning repo for testers moving into JavaScript, TypeScript, and Playwright automation. Every chapter is a folder, every lesson is a small file you can run on its own.
+A hands-on learning repository for software testers, with chapter-based examples in JavaScript, TypeScript, and Playwright automation.
 
 ---
 
